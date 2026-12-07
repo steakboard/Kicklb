@@ -1,0 +1,18 @@
+KICK LAB - installation (Windows 10/11, 64 bits)
+
+1. Copie le DOSSIER "KICK LAB.vst3" dans :
+      C:\Program Files\Common Files\VST3\
+   (il faut le dossier entier, pas seulement le fichier a l'interieur)
+
+2. FL Studio : Options > Manage plugins > "Find installed plugins" (ou Verify plugins),
+   puis ajoute KICK LAB depuis Add > "Instruments".
+   Ableton Live 11/12 : Preferences > Plug-ins > coche "Use VST3 Plug-in System Folders",
+   puis clique sur "Rescan". KICK LAB apparait dans Plug-ins > Instruments.
+
+3. Joue une note MIDI (n'importe laquelle) pour declencher le kick.
+   Le bouton FIRE KICK dans le plugin sert a pre-ecouter.
+
+Test sans DAW : lance "KICK LAB.exe" (version autonome).
+
+Windows SmartScreen peut avertir que le fichier n'est pas signe : c'est normal pour un
+plugin compile soi-meme.
